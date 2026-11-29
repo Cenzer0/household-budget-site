@@ -1,0 +1,110 @@
+// HomeLedger seed data: the sample household's money, September–November 2026.
+// Every figure is invented for the demo household (Maya & Jordan, two kids, one flat).
+// The store loads this only on first run; afterwards localStorage is the source of truth.
+
+export const CATEGORIES = [
+  { id: 'housing', label: 'Housing', color: '#2f6f6a' },
+  { id: 'groceries', label: 'Groceries', color: '#4c9a5f' },
+  { id: 'transport', label: 'Transport', color: '#3e7cb1' },
+  { id: 'utilities', label: 'Utilities', color: '#e8a13a' },
+  { id: 'dining', label: 'Dining out', color: '#d95f4b' },
+  { id: 'entertainment', label: 'Entertainment', color: '#8a6fb8' },
+  { id: 'health', label: 'Health', color: '#c25b8a' },
+  { id: 'education', label: 'Education', color: '#5b8c8a' },
+  { id: 'clothing', label: 'Clothing', color: '#a9713f' },
+  { id: 'household', label: 'Household', color: '#6b7c93' },
+  { id: 'savings', label: 'Savings', color: '#2e7d5b' },
+  { id: 'income', label: 'Income', color: '#2e7d5b' },
+  { id: 'other', label: 'Other', color: '#9aa5b1' },
+];
+
+export const MONTHLY_BUDGETS = {
+  housing: 1450, groceries: 750, transport: 220, utilities: 280, dining: 180,
+  entertainment: 120, health: 200, education: 180, clothing: 120,
+  household: 150, savings: 500,
+};
+
+export const SEED_TRANSACTIONS = [
+  // ---- November 2026 ----
+  { id: 't-nov-01', date: '2026-11-01', description: 'Paycheck — Maya (design studio)', category: 'income', amount: 3200, type: 'income' },
+  { id: 't-nov-02', date: '2026-11-01', description: 'Rent — Maple Court, Apt 12B', category: 'housing', amount: 1450, type: 'expense' },
+  { id: 't-nov-03', date: '2026-11-02', description: 'GreenMart — weekly shop', category: 'groceries', amount: 186.40, type: 'expense' },
+  { id: 't-nov-04', date: '2026-11-03', description: 'City Power & Light — electricity', category: 'utilities', amount: 132.75, type: 'expense' },
+  { id: 't-nov-05', date: '2026-11-04', description: 'Metro transit pass — November', category: 'transport', amount: 98, type: 'expense' },
+  { id: 't-nov-06', date: '2026-11-05', description: 'Corner Café — breakfast', category: 'dining', amount: 24.50, type: 'expense' },
+  { id: 't-nov-07', date: '2026-11-06', description: 'GreenMart — weekly shop', category: 'groceries', amount: 154.20, type: 'expense' },
+  { id: 't-nov-08', date: '2026-11-07', description: 'Kids’ soccer club — term fees', category: 'education', amount: 85, type: 'expense' },
+  { id: 't-nov-09', date: '2026-11-08', description: 'Cinema — family movie night', category: 'entertainment', amount: 42, type: 'expense' },
+  { id: 't-nov-10', date: '2026-11-09', description: 'Pharmacy — cold medicine', category: 'health', amount: 31.80, type: 'expense' },
+  { id: 't-nov-11', date: '2026-11-10', description: 'Fuel — Route 9 service station', category: 'transport', amount: 46.30, type: 'expense' },
+  { id: 't-nov-12', date: '2026-11-12', description: 'NorthLink Broadband — internet', category: 'utilities', amount: 79, type: 'expense' },
+  { id: 't-nov-13', date: '2026-11-13', description: 'GreenMart — weekly shop', category: 'groceries', amount: 172.65, type: 'expense' },
+  { id: 't-nov-14', date: '2026-11-14', description: 'Takeout — Thai kitchen', category: 'dining', amount: 58.40, type: 'expense' },
+  { id: 't-nov-15', date: '2026-11-15', description: 'Paycheck — Jordan (school district)', category: 'income', amount: 3200, type: 'income' },
+  { id: 't-nov-16', date: '2026-11-15', description: 'City Water — monthly bill', category: 'utilities', amount: 64.20, type: 'expense' },
+  { id: 't-nov-17', date: '2026-11-16', description: 'School lunch — top-up', category: 'education', amount: 45, type: 'expense' },
+  { id: 't-nov-18', date: '2026-11-17', description: 'GreenMart — weekly shop', category: 'groceries', amount: 198.10, type: 'expense' },
+  { id: 't-nov-19', date: '2026-11-18', description: 'Gym — family membership', category: 'health', amount: 39, type: 'expense' },
+  { id: 't-nov-20', date: '2026-11-19', description: 'Winter coats — the kids', category: 'clothing', amount: 124, type: 'expense' },
+  { id: 't-nov-21', date: '2026-11-20', description: 'Fuel — Route 9 service station', category: 'transport', amount: 41.75, type: 'expense' },
+  { id: 't-nov-22', date: '2026-11-21', description: 'StreamBox — monthly plan', category: 'entertainment', amount: 15.99, type: 'expense' },
+  { id: 't-nov-23', date: '2026-11-22', description: 'Takeout — pizza night', category: 'dining', amount: 47.50, type: 'expense' },
+  { id: 't-nov-24', date: '2026-11-23', description: 'GreenMart — weekly shop', category: 'groceries', amount: 161.30, type: 'expense' },
+  { id: 't-nov-25', date: '2026-11-24', description: 'Dentist — check-up, Maya', category: 'health', amount: 120, type: 'expense' },
+  { id: 't-nov-26', date: '2026-11-25', description: 'Plumber — fixed the leaky tap', category: 'household', amount: 89, type: 'expense' },
+  { id: 't-nov-27', date: '2026-11-26', description: 'Holiday market run', category: 'groceries', amount: 96.40, type: 'expense' },
+  { id: 't-nov-28', date: '2026-11-27', description: 'Transfer to emergency fund', category: 'savings', amount: 500, type: 'expense' },
+  { id: 't-nov-29', date: '2026-11-28', description: 'Bookshop — kids’ readers', category: 'education', amount: 28.90, type: 'expense' },
+  // ---- October 2026 ----
+  { id: 't-oct-01', date: '2026-10-01', description: 'Paycheck — Maya (design studio)', category: 'income', amount: 3200, type: 'income' },
+  { id: 't-oct-02', date: '2026-10-01', description: 'Rent — Maple Court, Apt 12B', category: 'housing', amount: 1450, type: 'expense' },
+  { id: 't-oct-03', date: '2026-10-03', description: 'GreenMart — weekly shop', category: 'groceries', amount: 171.55, type: 'expense' },
+  { id: 't-oct-04', date: '2026-10-05', description: 'City Power & Light — electricity', category: 'utilities', amount: 118.40, type: 'expense' },
+  { id: 't-oct-05', date: '2026-10-06', description: 'Metro transit pass — October', category: 'transport', amount: 98, type: 'expense' },
+  { id: 't-oct-06', date: '2026-10-09', description: 'GreenMart — weekly shop', category: 'groceries', amount: 188.90, type: 'expense' },
+  { id: 't-oct-07', date: '2026-10-11', description: 'Takeout — noodle bar', category: 'dining', amount: 52.75, type: 'expense' },
+  { id: 't-oct-08', date: '2026-10-13', description: 'NorthLink Broadband — internet', category: 'utilities', amount: 79, type: 'expense' },
+  { id: 't-oct-09', date: '2026-10-15', description: 'Paycheck — Jordan (school district)', category: 'income', amount: 3200, type: 'income' },
+  { id: 't-oct-10', date: '2026-10-16', description: 'GreenMart — weekly shop', category: 'groceries', amount: 164.25, type: 'expense' },
+  { id: 't-oct-11', date: '2026-10-18', description: 'Fuel — Route 9 service station', category: 'transport', amount: 52.10, type: 'expense' },
+  { id: 't-oct-12', date: '2026-10-20', description: 'Kids’ school trip — museum', category: 'education', amount: 60, type: 'expense' },
+  { id: 't-oct-13', date: '2026-10-22', description: 'GreenMart — weekly shop', category: 'groceries', amount: 179.80, type: 'expense' },
+  { id: 't-oct-14', date: '2026-10-24', description: 'Cinema — Saturday matinee', category: 'entertainment', amount: 36.50, type: 'expense' },
+  { id: 't-oct-15', date: '2026-10-26', description: 'Pharmacy — vitamins', category: 'health', amount: 44.60, type: 'expense' },
+  { id: 't-oct-16', date: '2026-10-27', description: 'Transfer to emergency fund', category: 'savings', amount: 500, type: 'expense' },
+  { id: 't-oct-17', date: '2026-10-29', description: 'New curtains — living room', category: 'household', amount: 76.40, type: 'expense' },
+  { id: 't-oct-18', date: '2026-10-31', description: 'Halloween pumpkins & treats', category: 'groceries', amount: 38.20, type: 'expense' },
+  // ---- September 2026 ----
+  { id: 't-sep-01', date: '2026-09-01', description: 'Paycheck — Maya (design studio)', category: 'income', amount: 3200, type: 'income' },
+  { id: 't-sep-02', date: '2026-09-01', description: 'Rent — Maple Court, Apt 12B', category: 'housing', amount: 1450, type: 'expense' },
+  { id: 't-sep-03', date: '2026-09-04', description: 'GreenMart — weekly shop', category: 'groceries', amount: 169.30, type: 'expense' },
+  { id: 't-sep-04', date: '2026-09-07', description: 'City Power & Light — electricity', category: 'utilities', amount: 141.90, type: 'expense' },
+  { id: 't-sep-05', date: '2026-09-10', description: 'School supplies — new term', category: 'education', amount: 112.40, type: 'expense' },
+  { id: 't-sep-06', date: '2026-09-12', description: 'GreenMart — weekly shop', category: 'groceries', amount: 183.75, type: 'expense' },
+  { id: 't-sep-07', date: '2026-09-15', description: 'Paycheck — Jordan (school district)', category: 'income', amount: 3200, type: 'income' },
+  { id: 't-sep-08', date: '2026-09-16', description: 'Fuel — Route 9 service station', category: 'transport', amount: 48.90, type: 'expense' },
+  { id: 't-sep-09', date: '2026-09-19', description: 'GreenMart — weekly shop', category: 'groceries', amount: 176.20, type: 'expense' },
+  { id: 't-sep-10', date: '2026-09-21', description: 'Takeout — burger night', category: 'dining', amount: 49.60, type: 'expense' },
+  { id: 't-sep-11', date: '2026-09-24', description: 'Dentist — check-up, Jordan', category: 'health', amount: 120, type: 'expense' },
+  { id: 't-sep-12', date: '2026-09-26', description: 'GreenMart — weekly shop', category: 'groceries', amount: 158.45, type: 'expense' },
+  { id: 't-sep-13', date: '2026-09-27', description: 'Transfer to emergency fund', category: 'savings', amount: 500, type: 'expense' },
+  { id: 't-sep-14', date: '2026-09-29', description: 'Shoes — school shoes, Lily', category: 'clothing', amount: 68, type: 'expense' },
+];
+
+export const SEED_GOALS = [
+  { id: 'g-1', name: 'Emergency fund', target: 6000, saved: 4250, note: 'Three months of essentials, for the unexpected.' },
+  { id: 'g-2', name: 'Family vacation — coast trip', target: 2400, saved: 1180, note: 'A week by the sea next summer, train tickets included.' },
+  { id: 'g-3', name: 'New car — down payment', target: 8000, saved: 2900, note: 'Replacing the old hatchback before it gives up.' },
+];
+
+export const SEED_BILLS = [
+  { id: 'b-1', name: 'Rent — Maple Court', amount: 1450, dueDay: 1, autopay: true, paidMonths: ['2026-09', '2026-10', '2026-11'] },
+  { id: 'b-2', name: 'City Power & Light', amount: 132.75, dueDay: 3, autopay: true, paidMonths: ['2026-09', '2026-10', '2026-11'] },
+  { id: 'b-3', name: 'Metro transit pass', amount: 98, dueDay: 4, autopay: false, paidMonths: ['2026-09', '2026-10', '2026-11'] },
+  { id: 'b-4', name: 'NorthLink Broadband', amount: 79, dueDay: 12, autopay: true, paidMonths: ['2026-09', '2026-10', '2026-11'] },
+  { id: 'b-5', name: 'City Water', amount: 64.20, dueDay: 15, autopay: true, paidMonths: ['2026-09', '2026-10', '2026-11'] },
+  { id: 'b-6', name: 'Mobile — family plan', amount: 112, dueDay: 18, autopay: true, paidMonths: ['2026-09', '2026-10'] },
+  { id: 'b-7', name: 'Gym — family membership', amount: 39, dueDay: 18, autopay: false, paidMonths: ['2026-09', '2026-10', '2026-11'] },
+  { id: 'b-8', name: 'StreamBox', amount: 15.99, dueDay: 21, autopay: true, paidMonths: ['2026-09', '2026-10', '2026-11'] },
+  { id: 'b-9', name: 'Home insurance', amount: 186, dueDay: 25, autopay: true, paidMonths: ['2026-09', '2026-10'] },
+];

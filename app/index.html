@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HomeLedger — the household budget, under one roof</title>
+<meta name="description" content="HomeLedger tracks a household's income, spending, budgets, bills and savings goals — all in the browser, all private, nothing leaves your device.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23e8a13a'/%3E%3Cpath d='M16 7 L26 16 H22 V25 H10 V16 H6 Z' fill='%231e4f4b'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#/"><span class="brand-mark">⌂</span> HomeLedger</a>
+    <nav id="nav" aria-label="Main navigation"></nav>
+  </div>
+</header>
+<main class="wrap" id="view"></main>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <p><strong>HomeLedger</strong> — a household budget site. Your data never leaves this browser: it is stored in localStorage on your own device, and the figures shown are a sample household you can edit, add to, or reset.</p>
+    <p><button class="btn small" id="reset-data" type="button">Reset to sample data</button></p>
+  </div>
+</footer>
+<script type="module" src="main.js"></script>
+</body>
+</html>
